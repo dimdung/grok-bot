@@ -20,3 +20,10 @@
 
 ### Build a routine Job in Grok Bot 
 - **FirstDay Enquiry Check** : Automatically check for new quote requests every hours 
+
+
+# Key learning outcomes
+1. Set up and master Grok Bot as an AI business partner to manage inbound and outbound sales activites
+2. Use Grok Bot to build a business landing page and Google forms to capture customer enquiries
+3. Research potential customers on LinkedIn and create personalized outreach messages using Grok Bot
+4. Build automated routinges to manage leads, track, enquiries, and prepare custeomer responses end to end 
