@@ -1,0 +1,2 @@
+In this project, we run "FirstDay Kits," a company founded by Jamie Brooks that offers an employee welcome-kit business: customizable onboarding kits starting at $79 per kit, which help companies create a positive first impression for new hires.
+We will leverage Grok Bot to build an online product catalogue, a landing page, and a quote request form in Google Forms; identify potential customers through LinkedIn; and use AI-powered automation with Google Sheets and Gmail to track enquiries, prepare personalized email drafts, and streamline customer follow-ups.
